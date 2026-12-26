@@ -479,7 +479,7 @@ header.finale .logo:after{display:none}
 .tribute{margin:.9em auto 0;text-wrap:balance}
 .wishes{gap:min(10vw,160px);margin-top:2.8svh}
 .wishes button{gap:.55em}
-.wishes span{font:400 clamp(16px,1.18vw,20px)/1.05 Body,sans-serif;letter-spacing:0}
+.wishes span{font:400 clamp(16px,1.18vw,20px)/1.05 Body,sans-serif;letter-spacing:0;text-decoration:underline;text-decoration-thickness:max(1px,.055em);text-underline-offset:.16em}
 .wishes b{display:block;font:400 clamp(30px,3.15vw,62px)/1.1 Novel,serif;color:#ffe598;letter-spacing:-.05em;margin-top:.12em}
 .bless-copy .steps{margin:2.3svh auto 0}
 .signoff{top:33%}
@@ -489,7 +489,7 @@ header.finale .logo:after{display:none}
 .step:hover,.transport>button:hover{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:translateY(-2px)}
 .events .ahead:hover{background:var(--red);border-color:var(--red)}
 .blessings .step:hover,.signoff .pill.outline:hover{color:var(--ink);background:var(--paper);border-color:var(--paper)}
-.wishes button:hover b,.return:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.return:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
 }
 .story-copy{top:43%}
 .story-copy h2{font-size:min(5.3vw,8svh);max-width:15ch;line-height:1.02}
