@@ -200,14 +200,13 @@ h1 em{position:absolute;left:.03em;bottom:-.066em;font:normal .83em/1 Script,cur
 #line svg{width:100%;height:100%}
 .snapshot{position:absolute;top:15.7%;left:28%;width:min(27.5vw,35svh);padding:min(1.15vw,1.6svh);background:#fffbed url(grain.svg);transform-origin:50% 0;box-shadow:0 2px 3px #442a2022,0 12px 32px #41251628;pointer-events:none!important}
 #how-we-met:not([inert]) .snapshot.on{pointer-events:auto!important}
-.snapshot img{width:100%;height:auto;aspect-ratio:4/4.4;object-fit:cover;object-position:center 39%}
-.snapshot span{display:block;text-align:center;font:clamp(22px,min(2.35vw,4.2svh),50px)/1.18 Pen;letter-spacing:-.04em;margin-top:.22em;transform:rotate(-3deg);color:#233748}
+.snapshot img{width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:contain}
 .snapshot:before{content:"";position:absolute;left:48%;top:-7.4%;height:14%;width:4%;background:linear-gradient(95deg,#e49f59 8%,#f0c887 12%,#efbf7e 78%,#ab602d 81%);border-radius:2px;box-shadow:0 2px 4px #39141040;transform:rotate(4deg)}
 .snapshot:after{content:"";position:absolute;left:47.5%;top:-1.8%;width:5%;height:1.2%;background:#72432f;transform:rotate(4deg)}
 .story-copy{left:70%;width:48%;top:42%;text-align:left}
 .story-copy h2,.track-detail h2{font-size:min(6.41vw,10.18svh);line-height:.98;max-width:10ch;text-wrap:balance}
 .story-copy h2{max-width:10.75ch}
-.story-copy .kicker,.track-detail .kicker,.venue .kicker,.invite .kicker{color:#9b1232}
+.track-detail .kicker,.venue .kicker,.invite .kicker{color:#9b1232}
 #memory p{max-width:33ch;margin-top:1.1em}
 .transport,.timeline,.extras{display:flex;align-items:center;gap:.65em}
 .transport{margin-top:1.3em;width:fit-content}
@@ -288,7 +287,6 @@ h1{font-size:min(18vw,10.55svh);margin:.16em 0 .25em;line-height:.9}
 #flock{width:19vw}
 .rider{width:min(103vw,59svh)}
 .snapshot{left:50%;top:11.8%;width:min(51vw,24svh);padding:1svh}
-.snapshot span{font-size:clamp(18px,2.5svh,29px)}
 .story-copy,.track-detail{left:50%;width:94%;translate:-50% 0;text-align:center;top:42%}
 .kicker{margin-bottom:.7em}
 .story-copy h2,.track-detail h2,.track-detail h2.long{font-size:clamp(35px,min(10.4vw,5.9svh),73px);max-width:none;margin-inline:auto}
@@ -346,9 +344,8 @@ header nav{gap:2.75vw}
 .bill{top:31%}
 #begin{font-size:14px;min-height:41px}
 .snapshot{top:13%;width:19svh}
-.snapshot span{font-size:16px}
 .story-copy{top:38%}
-.story-copy .kicker,.hand{display:none}
+.hand{display:none}
 .story-copy h2{font-size:31px}
 .transport{gap:4px}
 .track-detail{top:40%}
@@ -495,7 +492,6 @@ header.finale .logo:after{display:none}
 .story-copy h2{font-size:min(5.3vw,8svh);max-width:15ch;line-height:1.02}
 #memory p{margin-top:.85em;max-width:43ch;text-wrap:pretty}
 .story-copy .transport{margin-top:1em}
-.snapshot:nth-child(2) img,.snapshot:nth-child(3) img{object-position:50% 57%}
 dialog[data-kind=families]{width:min(840px,94vw);background:var(--paper) url(grain.svg)}
 dialog[data-kind=families] #inside{position:relative;overflow-x:hidden;padding:38px clamp(18px,3.2vw,44px);isolation:isolate}
 .familyList{text-align:center}
@@ -540,7 +536,7 @@ dialog[data-kind=album] #inside{padding:50px 12px 24px}
 .logo:after{top:calc(50% + 15cqw)}
 .story-copy{top:39.8%;width:93%}
 .story-copy h2{font-size:min(9.3vw,5svh);max-width:18ch}
-.snapshot{width:min(44vw,20.3svh)}
+.snapshot{width:min(43vw,19.25svh)}
 #memory p{font-size:clamp(15px,min(4.23vw,1.98svh),22px);line-height:1.35;margin:.7em auto 0;max-width:40ch}
 .story-copy .transport{margin-top:1.2svh}
 .invite-text .actions{gap:8px}
@@ -561,12 +557,11 @@ dialog[data-kind=album] #inside{padding:50px 12px 24px}
 .final-logo{margin-bottom:5svh}
 }
 @media (max-aspect-ratio:1/1) and (max-height:740px){
-.snapshot{width:18.6svh}
+.snapshot{width:17.75svh}
 .story-copy{top:38.8%}
 .story-copy h2{font-size:min(8.5vw,5.4svh)}
 #memory p{font-size:clamp(14px,2.19svh,16px);line-height:1.28;margin-top:.5em}
 .story-copy .transport{margin-top:.6svh}
-.story-copy .kicker{display:none}
 .story-copy .extras .textlink{min-height:34px}
 .steps{margin-top:1.2svh}
 .invite-text .pill,.invite-text .step.ahead{padding:.85em .85em}
@@ -578,7 +573,7 @@ dialog[data-kind=album] #inside{padding:50px 12px 24px}
 .signoff .return{margin:0}
 }
 @media (max-aspect-ratio:1/1) and (max-height:620px){
-.snapshot{width:16.3svh}
+.snapshot{width:15.9svh}
 .story-copy{top:36%}
 .story-copy h2{font-size:min(8.3vw,4.8svh)}
 #memory p{font-size:13.5px}
@@ -595,7 +590,6 @@ dialog[data-kind=album] #inside{padding:50px 12px 24px}
 .signoff .pill.outline{padding:.8em 1.2em}
 }
 @media(min-aspect-ratio:1001/1000) and (max-height:680px){
-.story-copy .kicker{display:none}
 .story-copy .transport{margin-top:1svh}
 .story-copy h2{font-size:7.1svh}
 #memory p{margin-top:.45em;font-size:clamp(13px,2.5svh,16px);line-height:1.28;max-width:49ch}
@@ -636,8 +630,6 @@ h1{font-size:min(16.9vw,10.55svh)}
 @media (max-height:555px) and (orientation:landscape){
 #moon{top:18%}
 }
-.snapshot:nth-child(2) img{object-fit:contain;background:#122044}
-.snapshot:nth-child(3) img{object-position:50% 69%}
 @media(max-height:555px) and (orientation:landscape){
 #line{clip-path:inset(0 58% 0 0)}
 .story-copy h2{max-width:none;line-height:1.02;font-size:min(4vw,7svh)}
