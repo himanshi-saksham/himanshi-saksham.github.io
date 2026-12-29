@@ -513,7 +513,8 @@ dialog[data-kind=album] #inside{padding:36px 22px 28px}
 .prints-view{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px;max-width:548px;margin:auto}
 #drawing{height:min(49svh,570px);aspect-ratio:3/4;width:auto;object-fit:contain}
 #tag{font:400 clamp(24px,2.2vw,36px)/1.03 Pen,cursive;letter-spacing:-.03em;min-height:2.15em;display:grid;align-items:center;margin:.3em auto .18em;color:#9f0f30;text-wrap:balance}
-#thumbnails{grid-template-columns:repeat(7,minmax(0,1fr));max-width:min(90%,480px);gap:9px;margin:0 auto}
+#drawing[src*="scooty.webp"]{aspect-ratio:1}
+#thumbnails{grid-template-columns:repeat(9,minmax(0,1fr));max-width:min(96%,548px);gap:9px;margin:0 auto}
 #thumbnails button{min-width:0;overflow:hidden}
 #thumbnails img{aspect-ratio:1}
 @media(max-width:760px){
@@ -530,6 +531,11 @@ dialog:is([data-kind=blessingH],[data-kind=blessingS]) #inside{padding:34px 23px
 #drawing{height:min(48svh,82vw)}
 dialog[data-kind=album] #inside{padding:50px 12px 24px}
 #thumbnails{gap:7px;max-width:100%}
+}
+@media(max-width:540px){
+#thumbnails{display:flex;justify-content:center;flex-wrap:wrap;max-width:292px;gap:9px}
+#thumbnails button{flex:0 0 calc((100% - 36px)/5)}
+#drawing{height:min(44svh,82vw)}
 }
 @media (max-aspect-ratio:1/1){
 .logo{width:clamp(84px,min(26vw,13.4svh),144px)}
